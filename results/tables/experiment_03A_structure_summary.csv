@@ -1,0 +1,7 @@
+DNA_Type,Algorithm,Time_ms,Comparisons,Match_Count
+Balanced Random,Boyer-Moore,10.932675000003655,36938.0,0.0
+Balanced Random,KMP,16.966952799975843,124999.0,0.0
+Balanced Random,Naive Search,24.888190399997256,133276.0,0.0
+Periodic ATGC,Boyer-Moore,9.381724800005031,24997.0,0.0
+Periodic ATGC,KMP,17.856879999999364,124996.0,0.0
+Periodic ATGC,Naive Search,56.220462799956294,474925.0,0.0

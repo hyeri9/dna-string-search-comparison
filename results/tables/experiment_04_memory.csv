@@ -1,0 +1,28 @@
+Pattern_Length,Algorithm,Memory_Bytes,Memory_KB
+4,Naive Search,0,0.0
+4,KMP,152,0.1484375
+4,Boyer-Moore,576,0.5625
+8,Naive Search,0,0.0
+8,KMP,184,0.1796875
+8,Boyer-Moore,640,0.625
+16,Naive Search,0,0.0
+16,KMP,248,0.2421875
+16,Boyer-Moore,768,0.75
+32,Naive Search,0,0.0
+32,KMP,376,0.3671875
+32,Boyer-Moore,1024,1.0
+64,Naive Search,0,0.0
+64,KMP,632,0.6171875
+64,Boyer-Moore,1536,1.5
+128,Naive Search,0,0.0
+128,KMP,1144,1.1171875
+128,Boyer-Moore,2560,2.5
+256,Naive Search,0,0.0
+256,KMP,2168,2.1171875
+256,Boyer-Moore,4704,4.59375
+512,Naive Search,0,0.0
+512,KMP,12364,12.07421875
+512,Boyer-Moore,17228,16.82421875
+1024,Naive Search,0,0.0
+1024,KMP,32844,32.07421875
+1024,Boyer-Moore,41804,40.82421875
